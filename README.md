@@ -4,7 +4,7 @@
 
 [![X](https://img.shields.io/badge/X-@RProDigest-000000?logo=x&logoColor=white)](https://x.com/RProDigest)
 [![Email](https://img.shields.io/badge/Email-RProDigest%40protonmail.com-6D4AFF?logo=protonmail&logoColor=white)](mailto:RProDigest@protonmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mubanga%20Nsofu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mubanga%20Nsofu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mubanga-nsofu/)
 
 ---
 
