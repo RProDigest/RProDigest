@@ -12,6 +12,7 @@
 
 - **Mobile network optimisation:** LTE / 5G RAN performance, energy efficiency and data-driven tuning
 - **Reinforcement learning and bandits** for network control
+- **World models:** learning models of an environment's dynamics to plan and train agents
 - **GeoAI and decision intelligence** for African markets
 - **R and data visualisation:** explanatory graphics built with the `tidyverse`
 
@@ -42,4 +43,5 @@
 ![mlr3](https://img.shields.io/badge/mlr3-1F4E79?logo=r&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![d3rlpy](https://img.shields.io/badge/d3rlpy-offline%20RL-6C3FC5)
 ![Quarto](https://img.shields.io/badge/Quarto-39729E?logo=quarto&logoColor=white)
