@@ -21,7 +21,7 @@
 | Project | What it is |
 |---|---|
 | [**ggplot-musings**](https://github.com/RProDigest/ggplot-musings) | Explanatory data visualisations in R and the `tidyverse`, including visual notes on deep learning lectures |
-| [**banditlab**](https://github.com/RProDigest/banditlab) [![CRAN status](https://www.r-pkg.org/badges/version/banditlab)](https://CRAN.R-project.org/package=banditlab) | R package for multi-armed bandit experimentation and policy comparison ([docs](https://rprodigest.github.io/banditlab/)) |
+| [**banditlab**](https://github.com/RProDigest/banditlab) [![R package](https://img.shields.io/badge/R%20package-v0.1.0-276DC3?logo=r&logoColor=white)](https://rprodigest.github.io/banditlab/) | R package for multi-armed bandit experimentation and policy comparison ([docs](https://rprodigest.github.io/banditlab/)) |
 | [**takealot-shopper-insights**](https://github.com/RProDigest/takealot-shopper-insights) | Shopper segmentation (KMeans) and purchase-intent prediction (XGBoost + SHAP) in a [live Python Shiny app](https://mubanga-nsofu.shinyapps.io/takealot_shopper_insights/) |
 | [**german-credit-risk-mlr3**](https://github.com/RProDigest/german-credit-risk-mlr3) | Credit risk scoring with XGBoost tuned by Bayesian optimisation in `mlr3` (ROC AUC 0.774) |
 | [**DataEcology-text**](https://github.com/RProDigest/DataEcology-text) | Geospatial analysis of data ecology in UK tech hubs, London and Manchester |
