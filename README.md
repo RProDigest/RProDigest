@@ -1,0 +1,45 @@
+# Hi, I'm Mubanga Nsofu 👋
+
+**Telecoms engineer and data scientist.** 20+ years across chipset (Qualcomm), vendor (Huawei, ZTE) and mobile-operator roles, now applying data science, reinforcement learning and GeoAI to network optimisation in Africa. Based in Johannesburg.
+
+[![X](https://img.shields.io/badge/X-@RProDigest-000000?logo=x&logoColor=white)](https://x.com/RProDigest)
+[![Email](https://img.shields.io/badge/Email-RProDigest%40protonmail.com-6D4AFF?logo=protonmail&logoColor=white)](mailto:RProDigest@protonmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mubanga%20Nsofu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID/)
+
+---
+
+### What I work on
+
+- **Mobile network optimisation:** LTE / 5G RAN performance, energy efficiency and data-driven tuning
+- **Reinforcement learning and bandits** for network control
+- **GeoAI and decision intelligence** for African markets
+- **R and data visualisation:** explanatory graphics built with the `tidyverse`
+
+### Featured projects
+
+| Project | What it is |
+|---|---|
+| [**ggplot-musings**](https://github.com/RProDigest/ggplot-musings) | Explanatory data visualisations in R and the `tidyverse`, including visual notes on deep learning lectures |
+| [**banditlab**](https://github.com/RProDigest/banditlab) | R package for adaptive bandit methods, with the companion book *Adaptive Bandit Methods with R* |
+
+### Ventures
+
+- **EquipIT:** independent telecoms consultancy
+- **DataScape:** GeoAI and decision intelligence for African markets
+
+### Publications and writing
+
+- IEEE GLOBECOM 2018 and other IEEE publications
+- *Winning Strategies for Sports Betting: Maximize Your Profits* (Leanpub, 2023)
+
+### Education
+
+- MSc Data Science (Distinction), University of East London
+- MSc Data Analytics · PGDip Big Data · BEng Electrical Engineering
+
+### Tools
+
+![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
+![tidyverse](https://img.shields.io/badge/tidyverse-1A162D?logo=tidyverse&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Quarto](https://img.shields.io/badge/Quarto-39729E?logo=quarto&logoColor=white)
