@@ -30,7 +30,9 @@
 ### Education
 
 - MSc Data Science (Distinction), University of East London
-- MSc Data Analytics · PGDip Big Data · BEng Electrical Engineering
+- MSc Data Analytics (GPA 4.0/4.0)
+- PGDip Big Data (Merit)
+- BEng Electrical Engineering
 
 ### Tools
 
