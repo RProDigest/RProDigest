@@ -29,7 +29,8 @@
 
 ### Publications and writing
 
-- IEEE GLOBECOM 2018 and other IEEE publications
+- *End-to-End Wireless Network Performance Evaluation Based on Application Quality Indicators*, IEEE GLOBECOM 2018
+- Other IEEE publications
 - *Adaptive Bandit Methods with R* (book in progress): teaches bandit algorithms by building transparent implementations in R; companion to the [banditlab](https://github.com/RProDigest/banditlab) package
 
 ### Education
