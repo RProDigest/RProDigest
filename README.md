@@ -20,17 +20,12 @@
 | Project | What it is |
 |---|---|
 | [**ggplot-musings**](https://github.com/RProDigest/ggplot-musings) | Explanatory data visualisations in R and the `tidyverse`, including visual notes on deep learning lectures |
-| [**banditlab**](https://github.com/RProDigest/banditlab) | R package for adaptive bandit methods, with the companion book *Adaptive Bandit Methods with R* |
-
-### Ventures
-
-- **EquipIT:** independent telecoms consultancy
-- **DataScape:** GeoAI and decision intelligence for African markets
+| [**banditlab**](https://github.com/RProDigest/banditlab) | R package for multi-armed bandit experimentation and policy comparison ([docs](https://rprodigest.github.io/banditlab/)) |
 
 ### Publications and writing
 
 - IEEE GLOBECOM 2018 and other IEEE publications
-- *Winning Strategies for Sports Betting: Maximize Your Profits* (Leanpub, 2023)
+- *Adaptive Bandit Methods with R* (book in progress): teaches bandit algorithms by building transparent implementations in R; companion to the [banditlab](https://github.com/RProDigest/banditlab) package
 
 ### Education
 
